@@ -10,4 +10,7 @@ const tracks = [
     { id: 5, title: 'Track 5', albumId: 5 }
 ];
 
+app.listen(port, () => {
+    console.log(`Listening on port ${port}`)
+})
 
